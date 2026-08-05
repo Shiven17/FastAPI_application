@@ -1,0 +1,12 @@
+[
+    {
+        "http_method": "A",
+        "path_prefix": "B",
+        "required_scope": "C"
+    },
+    {
+        "http_method": "A",
+        "path_prefix": "B",
+        "required_scope": "C"
+    }
+]
